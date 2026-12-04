@@ -1,0 +1,1 @@
+# PPKGPacker.py uses only Python stdlib. No pip dependencies.

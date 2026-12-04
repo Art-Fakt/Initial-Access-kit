@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="urn:schemas-Microsoft-com:Windows-ICD-Package-Config.v1.0">
+  <ID>{8757ad46-3484-47c3-85ad-615dba0b1d55}</ID>
+  <Name>Microsoft Office Deployment Tool</Name>
+  <Version>11.0.21285.306</Version>
+  <OwnerType>OEM</OwnerType>
+  <Rank>0</Rank>
+</Package>

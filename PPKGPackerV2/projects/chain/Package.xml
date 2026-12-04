@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="urn:schemas-Microsoft-com:Windows-ICD-Package-Config.v1.0">
+  <ID>{71ead5f2-5bc8-45aa-9b27-0bfa6765dccc}</ID>
+  <Name>Corporate System Configuration</Name>
+  <Version>1.0</Version>
+  <OwnerType>OEM</OwnerType>
+  <Rank>0</Rank>
+</Package>
