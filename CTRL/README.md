@@ -1,5 +1,5 @@
 ## Part of Initial Access Kit By AtF Security
-# CTRL Toolkit — Reconstruction & Analysis
+# CTRL Toolkit
 
 > Custom-built .NET post-exploitation toolkit featuring credential phishing, 
 > keylogging, RDP hijacking, and reverse tunneling (adapted with ligolo-ng).
@@ -9,7 +9,7 @@
 
 ## Overview
 
-CTRL is a sophisticated, single-operator post-exploitation toolkit that prioritizes **operational security** over feature breadth. All C2 interaction occurs through reverse tunnels to RDP sessions, avoiding traditional beacon patterns.
+CTRL is a single-operator post-exploitation toolkit that prioritizes **operational security** over feature breadth. All C2 interaction occurs through reverse tunnels to RDP sessions, avoiding traditional beacon patterns.
 
 ### Attack Chain
 
