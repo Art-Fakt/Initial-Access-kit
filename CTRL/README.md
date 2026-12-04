@@ -43,7 +43,6 @@ Operator Access:
 ```
 CTRL/
 ├── README.md                    # This file
-├── ANALYSIS.md                  # Detailed technical analysis
 ├── DETECTION.md                 # IOCs, YARA rules, Sigma rules
 ├── lnk_generator.py             # Generate weaponized LNK dropper
 ├── stager_builder.py            # Build PowerShell stager
@@ -219,44 +218,6 @@ Key IOCs:
 
 ---
 
-## Comparison: FRP vs ligolo-ng
-
-| Feature | Original (FRP) | This Version (ligolo-ng) |
-|---------|----------------|---------------------------|
-| **Tunnel Type** | Reverse SOCKS/TCP forward | Layer 3 tunnel (TUN) |
-| **Protocol** | Custom FRP protocol | TLS-wrapped |
-| **Configuration** | `frpc.ini` file | Command-line flags |
-| **Network Visibility** | FRP beacon patterns | Looks like HTTPS traffic |
-| **Pivot Capability** | Port forwarding only | Full network pivot (routes) |
-| **Detection Difficulty** | Medium (FRP signatures) | High (looks like VPN) |
-| **Operator UX** | Simple port forwards | Full network access |
-
-**Why ligolo-ng?**
-- ✅ More flexible routing (entire subnet access)
-- ✅ Better OPSEC (TLS-encrypted, looks like VPN)
-- ✅ No client config files (all CLI)
-- ✅ Dynamic listener creation
-- ✅ Cleaner agent (smaller binary)
-
----
-
-## Lab Testing
-
-### Setup Test Environment
-
-```bash
-# 1. Windows VM (victim)
-# 2. Linux VM (C2 server)
-# 3. Network: both on same subnet or routed
-
-# On C2 server:
-./demo/deploy_test.sh --c2 192.168.1.100 --victim 192.168.1.50
-
-# On Windows victim:
-# Copy Private_Key_kfxm7p9q_yek.lnk to desktop
-# Double-click to trigger attack chain
-```
-
 ### Verify Infection
 
 ```powershell
@@ -302,22 +263,3 @@ This toolkit is a reconstruction for:
 - Windows Hello Phishing: https://attack.mitre.org/techniques/T1056/002/
 
 ---
-
-## Training Resources
-
-- [ANALYSIS.md](ANALYSIS.md) — Deep-dive technical analysis
-- [DETECTION.md](DETECTION.md) — Detection engineering guide
-- `ctrl_toolkit/*.py` — Heavily commented source code
-- `demo/*.sh` — Step-by-step deployment scripts
-
----
-
-## Version History
-
-- **v1.0** (March 2026) — Initial reconstruction with ligolo-ng
-- Based on Censys analysis of original CTRL toolkit (February 2026)
-
----
-
-**Author**: AtF Security
-**License**: Educational / Research Use Only
